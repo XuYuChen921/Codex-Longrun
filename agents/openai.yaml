@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Longrun"
+  short_description: "Long-running Codex work with durable state"
+  default_prompt: "Use $codex-longrun to bootstrap or execute a long-running Codex task with project-local state, verification, stop rules, and a handoff."
